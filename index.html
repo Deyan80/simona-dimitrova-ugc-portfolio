@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simona Dimitrova | Luxury Digital Profile</title>
+
+<meta property="og:image" content="simona-share.jpg" />
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#07080d;
+--text:#f0ece2;
+--gold:#c9a44e;
+}
+
+[data-theme="light"]{
+--bg:#f5efe6;
+--text:#2a2116;
+--gold:#b8964a;
+}
+
+body{margin:0;font-family:'Cormorant Garamond',serif;background:var(--bg);color:var(--text);transition:.4s}
+.wrap{max-width:1200px;margin:auto;padding:40px}
+h1{font-size:56px;font-weight:300}
+h1 em{color:var(--gold);font-style:normal}
+p{font-size:20px;line-height:1.7}
+h2{margin-top:40px;font-family:'Jost',sans-serif;letter-spacing:2px;color:var(--gold)}
+.hero img{width:100%;border-radius:20px}
+.section{margin-top:40px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+img{width:100%;border-radius:16px}
+.btn{border:1px solid var(--gold);padding:10px 18px;background:none;color:var(--text);cursor:pointer;margin-right:10px}
+</style>
+</head>
+
+<body data-theme="dark">
+<div class="wrap">
+
+<h1 id="title">Симона Димитрова<br><em>Visual Influence & UGC Strategy</em></h1>
+
+<div class="hero">
+<img src="simona-01.jpg">
+</div>
+
+<div class="section">
+<h2 id="mainTitle">Основна информация</h2>
+<p id="p1">Симона е креативен създател на съдържание, фокусиран върху съвременните дигитални формати и комуникацията между бранд и аудитория. Работи в сферата на UGC и influencer маркетинга, като създава видеа и кампании, които не просто представят продукт, а изграждат усещане, доверие и желание.</p>
+<p id="p2">Паралелно с това участва в креативни проекти с фотографи, където развива визуални концепции и изгражда силно естетическо присъствие пред камера.</p>
+<p id="p3">Нейният подход комбинира естетика с разбиране за поведението на аудиторията — съдържание, което изглежда естествено, но е стратегически създадено да задържа внимание и да води до действие.</p>
+</div>
+
+<div class="section grid">
+<img src="simona-02.jpg">
+<img src="simona-03.jpg">
+</div>
+
+<div class="section">
+<h2 id="workTitle">Начин на работа</h2>
+<p id="p4">Симона изгражда съдържанието си с фокус върху автентичността и естественото въздействие, като поставя акцент върху реалното преживяване на продукта.</p>
+<p id="p5">Видеата ѝ следват стилистика, близка до потребителското съдържание — непринудени, директни и лесни за възприемане, което ги прави особено ефективни в дигитална среда.</p>
+<p id="p6">В същото време тя активно развива визуалния си стил и експериментира с различни формати и концепции.</p>
+</div>
+
+<div class="section grid">
+<img src="simona-04.jpg">
+<img src="simona-05.jpg">
+</div>
+
+<div class="section">
+<h2 id="valueTitle">Стойност</h2>
+<p id="p7">Симона създава съдържание, което не изглежда като реклама — и точно затова работи.</p>
+<p id="p8">Чрез естествено присъствие и близък до аудиторията стил, тя представя продуктите като част от реалния живот.</p>
+<p id="p9">Паралелно с това изгражда концепции и видеа, съобразени с целите на брандовете.</p>
+</div>
+
+<div class="section">
+<h2 id="shortTitle">Кратки секции</h2>
+<p id="p10"><strong>РАЗПОЗНАВАЕМА С:</strong><br>UGC видеа • Рекламно съдържание • Дигитално присъствие</p>
+<p id="p11"><strong>ФОКУС:</strong><br>Beauty • Lifestyle • Fashion</p>
+<p id="p12"><strong>ПОДХОД:</strong><br>Автентичност + стратегия + визуална естетика</p>
+</div>
+
+<div class="section">
+<button class="btn" onclick="toggleTheme()">Theme</button>
+<button class="btn" onclick="toggleMusic()">Music</button>
+<button class="btn" onclick="toggleLang()">BG / EN</button>
+</div>
+
+<audio id="music" loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+let currentTheme='dark';
+function toggleTheme(){
+currentTheme=currentTheme==='dark'?'light':'dark';
+document.body.setAttribute('data-theme',currentTheme);
+}
+
+function toggleMusic(){
+const m=document.getElementById('music');
+if(m.paused){m.play()}else{m.pause()}
+}
+
+let lang='bg';
+function toggleLang(){
+lang=lang==='bg'?'en':'bg';
+
+if(lang==='en'){
+document.getElementById('title').innerHTML='Simona Dimitrova<br><em>Visual Influence & UGC Strategy</em>';
+document.getElementById('mainTitle').innerText='Main Information';
+document.getElementById('p1').innerText='Simona is a creative content creator focused on modern digital formats and communication between brands and audiences.';
+document.getElementById('p2').innerText='She collaborates with photographers, developing visual concepts and strong on-camera presence.';
+document.getElementById('p3').innerText='Her approach combines aesthetics with audience psychology — content that feels natural but drives action.';
+
+document.getElementById('workTitle').innerText='Workflow';
+document.getElementById('p4').innerText='She builds content focused on authenticity and real product experience.';
+document.getElementById('p5').innerText='Her videos follow a natural, user-generated style — direct and effective.';
+document.getElementById('p6').innerText='She continuously evolves her visual style and experiments with formats.';
+
+document.getElementById('valueTitle').innerText='Value';
+document.getElementById('p7').innerText='She creates content that does not feel like advertising — and that is why it works.';
+document.getElementById('p8').innerText='Products are presented as part of real life.';
+document.getElementById('p9').innerText='She builds concepts aligned with brand goals.';
+
+document.getElementById('shortTitle').innerText='Key Sections';
+document.getElementById('p10').innerHTML='<strong>KNOWN FOR:</strong><br>UGC videos • Advertising content • Digital presence';
+document.getElementById('p11').innerHTML='<strong>FOCUS:</strong><br>Beauty • Lifestyle • Fashion';
+document.getElementById('p12').innerHTML='<strong>APPROACH:</strong><br>Authenticity + strategy + visual aesthetics';
+
+}else{
+location.reload();
+}
+}
+</script>
+
+</body>
+</html>
